@@ -6,9 +6,10 @@ This page will have list of ideas that members will present for the project
 
 ## Idea 1
 
+### Website for splitting group and personal expenses
+
 **Proposed By**: Het Patel
 
-**Website for splitting group and personal expenses (similar to splitwise)**### ### 
 ### Features
 - User account
 - Groups
