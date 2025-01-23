@@ -1,5 +1,4 @@
-# Meeting 1 Date
-
+# Meeting 1
 
 | Date | Length |
 |------|--------|
