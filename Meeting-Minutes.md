@@ -11,3 +11,4 @@
 - Discussed about project proposal
 - Decided to finalize an Idea by Monday 27 Jan 2025
 - After finalizing the ides, from Monday to Thursday we'll work on **Vision Statement**, Polishing up the features, architecture and user stories
+- We hope to meet TA on Friday Jan 24 to discuss our ideas and get more info related to project.
