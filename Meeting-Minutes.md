@@ -1,4 +1,4 @@
-# Meeting 1 Date: 22 Jan 2025
+# Meeting 1 Date
 
 
 | Date | Length |
