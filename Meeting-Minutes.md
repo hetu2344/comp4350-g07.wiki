@@ -52,9 +52,27 @@
 
 | Date | Length |
 |------|--------|
-|31 Jan 2025| 30 minutes|
+|31 Jan 2025| 15 mins|
 
 - Members attended: Everyone except Aidan
 
 ## Summary
-- 
+- Het demonstrated the project idea to TA.
+- Drop few features as according to TA, there might be too many features to complete in this project for this course. Else the idea is good.
+- TA went through the github repo to grade the sprint 1.
+
+# Meeting 5
+
+| Date | Length |
+|------|--------|
+|31 Jan 2025| 1 hour|
+
+- Members attended: Everyone except Risham
+
+## Summary
+- Based on TA's feedback we decided on how and what kind of features of the website we will drop.
+- We decided that during the time of **sprint 2**, as we will work on implementing the project feature we will have good experience on how the project is going and what requirements are more important than others and make decision at the end of sprint 2 on what to drop and what to continue with
+- We came up with 3 different ideas on what things to drop
+1) Drop the customer section of the application and just make the application only for restaurant employee. (Het)
+2) Drop the reservation feature. (Seyi)
+3) Drop the sales analysis feature. (Aidan)
