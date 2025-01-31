@@ -41,9 +41,9 @@
 |------|--------|
 |29 Jan 2025|1 hours|
 
-- Members attended: Het, Aswin, Seyi and Adain
+- Members attended: Het, Aswin, Seyi and Aidan
 
 ## Summary
-- Approached Adain and seyi with idea of the restaurant management.
+- Approached Aidan and Seyi with idea of the restaurant management.
 - Worked on presentation of our idea that we will present in class tomorrow.
 - Assigned each group member the set slides that they will be responsible for in presentarion
