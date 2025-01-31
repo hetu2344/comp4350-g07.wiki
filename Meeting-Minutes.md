@@ -46,4 +46,15 @@
 ## Summary
 - Approached Aidan and Seyi with idea of the restaurant management.
 - Worked on presentation of our idea that we will present in class tomorrow.
-- Assigned each group member the set slides that they will be responsible for in presentarion
+- Assigned each group member the set slides that they will be responsible for in presentation
+
+# Meeting 4 (TA)
+
+| Date | Length |
+|------|--------|
+|31 Jan 2025| 30 minutes|
+
+- Members attended: Everyone except Aidan
+
+## Summary
+- 
