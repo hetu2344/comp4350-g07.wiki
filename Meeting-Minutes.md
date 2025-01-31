@@ -35,7 +35,7 @@
 - Number of features to release by each sprint are provided in rubric.
 - A question to ask proff: Which branch to provide for grading, main or dev?
 
-# Meeting 2 (TA)
+# Meeting 3
 
 | Date | Length |
 |------|--------|
