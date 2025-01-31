@@ -39,12 +39,11 @@
 
 | Date | Length |
 |------|--------|
-|28 Jan 2025|2 hours|
+|29 Jan 2025|1 hours|
 
-- Members attended: Het, Aswin, Divy and Risham
+- Members attended: Het, Aswin, Seyi and Adain
 
 ## Summary
-- Our initial idea was related to a website to rent a parking spot, which later dropped.
-- After exploring other ideas like restaurant and parking lot management, personal management, we decided to implement a restaurant management website.
-- Initially, there was a wave of confusion related to including few features like inventory management, online order service and more. However, they were later dropped as we came up with more specify requirements for our project.
-- Started working on presentation by first writing all of the contents in a single google doc.
+- Approached Adain and seyi with idea of the restaurant management.
+- Worked on presentation of our idea that we will present in class tomorrow.
+- Assigned each group member the set slides that they will be responsible for in presentarion
