@@ -76,3 +76,16 @@
 1) Drop the customer section of the application and just make the application only for restaurant employee. (Het)
 2) Drop the reservation feature. (Seyi)
 3) Drop the sales analysis feature. (Aidan)
+
+# Meeting 6
+
+| Date | Length |
+|------|--------|
+|11th Feb 2025| 45 minutes|
+
+- Members attended: Het, Aswin, Seyi, Divy
+
+## Summary
+- Aswin and Het shared some sample ideas for Front end
+- Decided on who will do frontend and backend for each feature
+- Had some discussions related to docker and postman
