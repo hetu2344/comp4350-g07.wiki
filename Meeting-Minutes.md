@@ -89,3 +89,31 @@
 - Aswin and Het shared some sample ideas for Front end
 - Decided on who will do frontend and backend for each feature
 - Had some discussions related to docker and postman
+
+# Meeting 7
+
+| Date | Length |
+|------|--------|
+|19th Feb 2025| 30 minutes|
+
+- Members attended: Het, Seyi, Divy, Aidan
+
+## Summary
+- Meeting to catch up on how things are going so far for front and back end dev..
+- Discussed details regarding modules and routes in back end.
+- Discussion on Docker implementation and viewing some sample code
+- Updated each other on API routes and calls for proper joint development
+
+# Meeting 8
+
+| Date | Length |
+|------|--------|
+|27th Feb 2025| 1 hour|
+
+- Members attended: Het, Aswin, Seyi, Divy, Aidan, Risham
+
+## Summary
+- Final meeting to discuss any last minute issues with sprint 2
+- Group members showcased all their latest and almost finalized UI.
+- Discussed about some data type requirements for table management feature.
+- Discussed about successfully containerizing the whole website and implement a MAKE file.
