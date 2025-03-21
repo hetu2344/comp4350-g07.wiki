@@ -117,3 +117,46 @@
 - Group members showcased all their latest and almost finalized UI.
 - Discussed about some data type requirements for table management feature.
 - Discussed about successfully containerizing the whole website and implement a MAKE file.
+
+# Meeting 9
+
+| Date | Length |
+|------|--------|
+|13th Mar 2025| 1 hour|
+
+- Members attended: Het, Seyi, Risham
+
+## Summary
+- Discuss Sprint 3 goals
+- Divide tasks for testing, front end and back end development.
+- Discuss details regarding previous sprint such as goals missed, front end drawbacks etc
+- Risham presented some layout ideas for order management feature
+- Het discussed back end requirements for sales analysis
+
+# Meeting 10
+
+| Date | Length |
+|------|--------|
+|17th Mar 2025| 30 minutes|
+
+- Members attended: Het, Aswin, Seyi, Divy, Risham
+
+## Summary
+- Aswin presented layout ideas for sales analysis
+- Seyi presented almost completed Table management diagram
+- Divy updated everyone on his work with testing, and development of order management back end
+
+# Meeting 11
+
+| Date | Length |
+|------|--------|
+|19th Feb 2025| 1 hour|
+
+- Members attended: Het, Divy, Seyi, Risham
+
+## Summary
+- Everyone shared what they have done and what is left to do for sprint 3
+- Some goals to achieve (At the least, get core elements done) were discussed (Have a working website with the core features, CI/CD, and proper docs)
+- Group discussed on remaining tests that required completion
+- Seyi shared a bug that was causing his front end instance to malfunction, the group came together and helped him fix it
+- Meeting ended and rest of the updates took place on discord
