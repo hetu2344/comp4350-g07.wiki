@@ -167,7 +167,7 @@
 |------|--------|
 |21th March 2025| 1 hour|
 
-- Members attended: Het, Divy, Seyi, Risham,
+- Members attended: TA,Het, Divy, Seyi, Risham,
 
 ## Summary
 - Divy showed all the features completed to TA.
