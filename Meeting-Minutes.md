@@ -150,7 +150,7 @@
 
 | Date | Length |
 |------|--------|
-|19th Feb 2025| 1 hour|
+|19th March 2025| 1 hour|
 
 - Members attended: Het, Divy, Seyi, Risham
 
@@ -160,3 +160,18 @@
 - Group discussed on remaining tests that required completion
 - Seyi shared a bug that was causing his front end instance to malfunction, the group came together and helped him fix it
 - Meeting ended and rest of the updates took place on discord
+
+# Meeting 12
+
+| Date | Length |
+|------|--------|
+|21th March 2025| 1 hour|
+
+- Members attended: Het, Divy, Seyi, Risham,
+
+## Summary
+- Divy showed all the features completed to TA.
+- TA advised some improvements in Table Management features.
+- Het described how the UI for sales analysis was made.
+- TA asked us to check the CI/CD pipeline by adding something in ReadMe.md file.
+- Meeting ended and rest of the updates took place on discord.
