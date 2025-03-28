@@ -167,11 +167,40 @@
 |------|--------|
 |21th March 2025| 1 hour|
 
-- Members attended: TA,Het, Divy, Seyi, Risham,
+- Members attended: TA, Het, Divy, Seyi, Risham,
 
 ## Summary
 - Divy showed all the features completed to TA.
 - TA advised some improvements in Table Management features.
 - Het described how the UI for sales analysis was made.
 - TA asked us to check the CI/CD pipeline by adding something in ReadMe.md file.
+- Meeting ended and rest of the updates took place on discord.
+
+# Meeting 13
+
+| Date | Length |
+|------|--------|
+|22th March 2025| 1 hour|
+
+- Members attended: Het, Divy, Seyi, Risham
+
+## Summary
+- Everyone discussed distribution of tasks.
+- Divy was assigned to improve table management.
+- Het was assigned to do load testing.
+- Seyi and Aswin were assigned to do acceptance testing.
+- Meeting ended and rest of the updates took place on discord.
+
+# Meeting 14
+
+| Date | Length |
+|------|--------|
+|26th March 2025| 1 hour|
+
+- Members attended: Het, Divy, Seyi, Risham, Aswin
+
+## Summary
+- Everyone discussed how was there progress.
+- Risham assigned to do refactoring and documentation checks.
+- Het and Divy decided to do security scanner.
 - Meeting ended and rest of the updates took place on discord.
